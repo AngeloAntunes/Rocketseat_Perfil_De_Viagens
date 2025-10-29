@@ -1,0 +1,80 @@
+main {
+  background-color: var(--surface-color);
+  padding-block: 32px;
+}
+
+main .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main .container section {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  max-width: 600px;
+}
+
+main .container section img {
+  width: 176px;
+  height: 176px;
+  object-fit: cover;
+}
+
+main .container section div h1 {
+  font: var(--text-lg);
+  color: var(--text-color-primary);
+  margin-bottom: 8px;
+}
+
+main .container section div p {
+  font: var(--text-md);
+}
+
+main .container ul {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+main .container ul li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: var(--text-md);
+
+  i {
+    font-size: 24px;
+    color: var(--brand-color);
+  }
+}
+
+@media (max-width: 1024px) {
+  main .container {
+    flex-direction: column;
+  }
+
+  main .container ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-top: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  main .container section img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 500px) {
+  main .container section {
+    flex-direction: column;
+  }
+
+  main .container section div {
+    text-align: center;
+  }
+}
